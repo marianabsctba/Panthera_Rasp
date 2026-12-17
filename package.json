@@ -1,0 +1,10 @@
+{
+  "name": "panthera-rasp",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "exemplo": "node ferramentas/montar-exemplo.js",
+    "teste": "node ferramentas/testar.js",
+    "servir": "node ferramentas/servir.js"
+  }
+}
